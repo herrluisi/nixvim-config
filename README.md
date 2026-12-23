@@ -24,7 +24,7 @@ nix run github:herrluisi/nixvim-config
 
 If you want to try the configuration you can just add it temporary to your profile:
 ```bash
-nix profile install github:herrluisi/nixvim-config
+nix profile add github:herrluisi/nixvim-config
 ```
 
 To remove it from your profile:
@@ -107,6 +107,7 @@ Descriptions of all the config files/plugins used in this configuration.
 | --- | --- |
 | autosave.nix | autosaves files |
 | muren.nix | advanced search and replace |
+| markdown-preview.nix | preview the markdown file in browser (incl. mermaid diagrams) |
 | telescope.nix | Extendable fuzzy finder over lists. |
 | toggleterm.nix | toggles the terminal |
 | trouble.nix | Provides a pretty list for showing diagnostics, references, telescope results, quickfix and location lists | 
