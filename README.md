@@ -120,7 +120,6 @@ Descriptions of all the config files/plugins used in this configuration.
 
 
 ## Contributing
-
 If there is something that you feel that is not quite right, or you have ideas for improvement, please submit an issue or a PR.
 
 ## Acknowledgements
