@@ -1,6 +1,7 @@
 {
   imports = [
     ./autosave.nix
+    ./markdown-preview.nix
     ./muren.nix
     ./telescope.nix
     ./toggleterm.nix
